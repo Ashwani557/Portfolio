@@ -1,0 +1,71 @@
+# 🌐 Personal Portfolio Website
+
+This is my personal portfolio website showcasing my skills, projects, and academic background.  
+It is designed to give a quick overview of who I am, what I do, and the projects I have worked on.
+
+---
+
+## 👨‍💻 About Me
+
+Hi, I’m **Ashwani Pandey**, a **3rd-year Integrated M.Tech student in Computational and Data Science** at **VIT Bhopal University**.  
+I have a strong interest in **Machine Learning, Data Science, and Web Development**, and I enjoy building real-world projects that solve practical problems.
+
+---
+
+## 🛠️ Skills
+
+- **Programming Languages:** Python, Java  
+- **Web Technologies:** HTML, CSS, JavaScript  
+- **Machine Learning:** Supervised & Unsupervised Learning, Model Training  
+- **Databases:** SQL  
+- **Tools & Platforms:** Git, GitHub, VS Code  
+
+---
+
+## 📂 Projects
+
+### 🔹 Smart Traffic Control System
+- Implemented using **Reinforcement Learning**
+- Optimizes traffic flow dynamically based on congestion
+
+### 🔹 Fall Detection System
+- Built using **YOLO (Object Detection)**
+- Detects human falls in real-time for safety applications
+
+### 🔹 Fire Detection System
+- Implemented using **YOLO**
+- Detects fire from images/video streams
+
+### 🔹 Weather Prediction System
+- Machine Learning–based prediction using historical weather data
+
+---
+
+## 🎓 Education
+
+**Integrated M.Tech – Computational and Data Science**  
+VIT Bhopal University  
+**Current CGPA:** 8.5  
+**Year:** 3rd  
+
+---
+
+## 🌐 Portfolio Preview
+
+Once deployed using **GitHub Pages**, the portfolio will be live at:  
+👉 https://ashwani557.github.io/portfolio/
+
+---
+
+## 🔗 Connect With Me
+
+- **GitHub:** https://github.com/Ashwani557  
+- **LinkedIn:** https://www.linkedin.com/in/ashwani-pandey-1397a4313/
+
+---
+
+## 📌 How to Use This Project
+
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/Ashwani557/portfolio.git
